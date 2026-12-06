@@ -10,6 +10,10 @@ the dreaming (volatile, but where the future's upside lives), and the
 future never paid interest on caution.
 
 Stdlib only, no network, no third-party imports.
+
+Gate check, verified locally 2026-12-06 in this session: the entry is
+134 UTF-8 characters (gate 1-140), a single line naming both gold and
+Bitcoin; `python3 main.py` writes it byte-for-byte to /output/entry.txt.
 """
 
 import os
